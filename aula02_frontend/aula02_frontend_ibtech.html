@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IbTech — HTML, CSS e JavaScript</title>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Outfit:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="aula02_frontend_ibtech.css">
+</head>
+<body>
+
+    <!-- S1: CAPA -->
+    <div class="slide active cs" id="s1">
+        <div class="tag">IbTech — Encontro 02</div>
+        <h1><span>HTML</span>, <span>CSS</span> e <span>JS</span></h1>
+        <p class="sub">Construindo interfaces: do código ao visual</p>
+        <div class="lf">IbTech — Liga de Tecnologia | Ibmec BH</div>
+        <div class="sn">01</div>
+    </div>
+
+    <!-- S2: AGENDA -->
+    <div class="slide" id="s2">
+        <div class="tag">Agenda</div>
+        <h2>O que vamos ver <span>hoje</span></h2>
+        <div class="g3">
+            <div class="card ca">
+                <h3>Bloco 1</h3>
+                <p>HTML + CSS juntos: estrutura e estilo construídos em paralelo na prática</p>
+            </div>
+            <div class="card co">
+                <h3>Bloco 2</h3>
+                <p>JavaScript: conectar lógica com a interface, manipular elementos e criar interatividade</p>
+            </div>
+            <div class="card cp">
+                <h3>Bloco 3</h3>
+                <p>Exercício prático: vocês recebem um código base e transformam ele em algo bonito e funcional</p>
+            </div>
+        </div>
+        <div class="hb">
+            <p>Vocês já viram lógica, condicionais e loops em C. Hoje vocês vão ver como isso se aplica no mundo visual.</p>
+        </div>
+        <div class="sn">02</div>
+        <div class="lf">IbTech — Ibmec BH</div>
+    </div>
+
+    <!-- S3: AS 3 CAMADAS -->
+    <div class="slide" id="s3">
+        <div class="tag">Bloco 1 — Visão geral</div>
+        <h2>As <span>3 camadas</span> de uma página web</h2>
+        <div class="g3">
+            <div class="card ca" style="text-align:center">
+                <h3 style="font-size:36px">HTML</h3>
+                <p style="font-size:18px;color:var(--text)">Estrutura</p>
+                <p>O esqueleto. Define O QUE aparece na tela.</p>
+            </div>
+            <div class="card co" style="text-align:center">
+                <h3 style="font-size:36px;color:var(--orange)">CSS</h3>
+                <p style="font-size:18px;color:var(--text)">Estilo</p>
+                <p>A roupa. Define COMO aparece (cores, tamanhos, posições).</p>
+            </div>
+            <div class="card cp" style="text-align:center">
+                <h3 style="font-size:36px;color:var(--purple)">JavaScript</h3>
+                <p style="font-size:18px;color:var(--text)">Comportamento</p>
+                <p>O cérebro. Define O QUE ACONTECE quando o usuário interage.</p>
+            </div>
+        </div>
+        <div class="hb">
+            <p>Analogia: HTML é a casa (paredes, portas, janelas). CSS é a decoração (pintura, móveis). JS é a automação (luzes que acendem ao entrar).</p>
+        </div>
+        <div class="sn">03</div>
+        <div class="lf">IbTech — Ibmec BH</div>
+    </div>
+
+    <!-- S4: HTML BÁSICO -->
+    <div class="slide" id="s4">
+        <div class="tag">Bloco 1 — HTML</div>
+        <h2>Tudo é <span>caixa</span> dentro de caixa</h2>
+        <div class="g2">
+            <div class="cb" style="font-size:14px">
+                <span class="tag-name">&lt;html&gt;</span><br>
+                <span class="tag-name">&nbsp;&nbsp;&lt;head&gt;</span><br>
+                <span class="tag-name">&nbsp;&nbsp;&nbsp;&nbsp;&lt;title&gt;</span>Minha Página<span class="tag-name">&lt;/title&gt;</span><br>
+                <span class="tag-name">&nbsp;&nbsp;&lt;/head&gt;</span><br>
+                <span class="tag-name">&nbsp;&nbsp;&lt;body&gt;</span><br>
+                <span class="tag-name">&nbsp;&nbsp;&nbsp;&nbsp;&lt;h1&gt;</span>Título<span class="tag-name">&lt;/h1&gt;</span><br>
+                <span class="tag-name">&nbsp;&nbsp;&nbsp;&nbsp;&lt;p&gt;</span>Um parágrafo<span class="tag-name">&lt;/p&gt;</span><br>
+                <span class="tag-name">&nbsp;&nbsp;&nbsp;&nbsp;&lt;div&gt;</span><br>
+                <span class="tag-name">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&lt;p&gt;</span>Dentro de uma caixa<span class="tag-name">&lt;/p&gt;</span><br>
+                <span class="tag-name">&nbsp;&nbsp;&nbsp;&nbsp;&lt;/div&gt;</span><br>
+                <span class="tag-name">&nbsp;&nbsp;&lt;/body&gt;</span><br>
+                <span class="tag-name">&lt;/html&gt;</span>
+            </div>
+            <div>
+                <h3>Tags essenciais</h3>
+                <div class="card" style="margin-bottom:8px">
+                    <p><span class="tag-name" style="color:var(--red)">&lt;h1&gt;</span> a <span class="tag-name" style="color:var(--red)">&lt;h6&gt;</span> → Títulos (h1 maior, h6 menor)</p>
+                </div>
+                <div class="card" style="margin-bottom:8px">
+                    <p><span class="tag-name" style="color:var(--red)">&lt;p&gt;</span> → Parágrafo de texto</p>
+                </div>
+                <div class="card" style="margin-bottom:8px">
+                    <p><span class="tag-name" style="color:var(--red)">&lt;div&gt;</span> → Caixa genérica (container)</p>
+                </div>
+                <div class="card" style="margin-bottom:8px">
+                    <p><span class="tag-name" style="color:var(--red)">&lt;img&gt;</span> → Imagem</p>
+                </div>
+                <div class="card" style="margin-bottom:8px">
+                    <p><span class="tag-name" style="color:var(--red)">&lt;a&gt;</span> → Link</p>
+                </div>
+                <div class="card">
+                    <p><span class="tag-name" style="color:var(--red)">&lt;button&gt;</span> → Botão</p>
+                </div>
+            </div>
+        </div>
+        <div class="sn">04</div>
+        <div class="lf">IbTech — Ibmec BH</div>
+    </div>
+
+    <!-- S5: CLASSES E IDs -->
+    <div class="slide" id="s5">
+        <div class="tag">Bloco 1 — HTML</div>
+        <h2>Identificando elementos: <span>class</span> e <span>id</span></h2>
+        <div class="g2">
+            <div>
+                <div class="cb" style="font-size:14px">
+                    <span class="tag-name">&lt;div</span> <span class="attr">class</span>=<span class="val">"card"</span><span class="tag-name">&gt;</span><br>
+                    <span class="tag-name">&nbsp;&nbsp;&lt;h2</span> <span class="attr">id</span>=<span class="val">"nome"</span><span class="tag-name">&gt;</span>Igor<span class="tag-name">&lt;/h2&gt;</span><br>
+                    <span class="tag-name">&nbsp;&nbsp;&lt;p</span> <span class="attr">class</span>=<span class="val">"info"</span><span class="tag-name">&gt;</span>Presidente<span class="tag-name">&lt;/p&gt;</span><br>
+                    <span class="tag-name">&lt;/div&gt;</span>
+                </div>
+            </div>
+            <div>
+                <div class="card ca" style="margin-bottom:12px">
+                    <h3>class</h3>
+                    <p>Rótulo reutilizável. Vários elementos podem ter a mesma classe. Usado pra estilizar grupos.</p>
+                </div>
+                <div class="card co">
+                    <h3>id</h3>
+                    <p>Identificador único. Só UM elemento por id. Usado pra pegar elemento específico no JS.</p>
+                </div>
+            </div>
+        </div>
+        <div class="hb">
+            <p>Classes são pra CSS (estilo em grupo). IDs são pra JS (pegar um elemento específico).</p>
+        </div>
+        <div class="sn">05</div>
+        <div class="lf">IbTech — Ibmec BH</div>
+    </div>
+
+    <!-- S6: CSS BÁSICO -->
+    <div class="slide" id="s6">
+        <div class="tag">Bloco 1 — CSS</div>
+        <h2>Estilizando: <span>CSS</span></h2>
+        <div class="g2">
+            <div>
+                <div class="cb" style="font-size:14px">
+                    <span class="tag-name">&lt;style&gt;</span><br>
+                    <span class="sel">.card</span> {<br>
+                    &nbsp;&nbsp;<span class="prop">background-color</span>: <span class="val">#1e1e2e</span>;<br>
+                    &nbsp;&nbsp;<span class="prop">color</span>: <span class="val">white</span>;<br>
+                    &nbsp;&nbsp;<span class="prop">padding</span>: <span class="num">20px</span>;<br>
+                    &nbsp;&nbsp;<span class="prop">border-radius</span>: <span class="num">12px</span>;<br>
+                    &nbsp;&nbsp;<span class="prop">margin</span>: <span class="num">10px</span>;<br>
+                    &nbsp;&nbsp;<span class="prop">width</span>: <span class="num">300px</span>;<br>
+                    }<br>
+                    <span class="tag-name">&lt;/style&gt;</span>
+                </div>
+            </div>
+            <div>
+                <h3>Seletores</h3>
+                <div class="card" style="margin-bottom:8px">
+                    <p><span style="color:var(--red)">tag</span> → h1 { } (todas as h1)</p>
+                </div>
+                <div class="card" style="margin-bottom:8px">
+                    <p><span style="color:var(--red)">.classe</span> → .card { } (todos com class="card")</p>
+                </div>
+                <div class="card" style="margin-bottom:8px">
+                    <p><span style="color:var(--red)">#id</span> → #nome { } (o elemento com id="nome")</p>
+                </div>
+                <h3 style="margin-top:16px">Propriedades essenciais</h3>
+                <p style="font-size:15px">color, background-color, font-size, padding, margin, border, border-radius, width, height</p>
+            </div>
+        </div>
+        <div class="sn">06</div>
+        <div class="lf">IbTech — Ibmec BH</div>
+    </div>
+
+    <!-- S7: BOX MODEL -->
+    <div class="slide" id="s7">
+        <div class="tag">Bloco 1 — CSS</div>
+        <h2>O <span>Box Model</span>: como toda caixa funciona</h2>
+        <div class="g2">
+            <div style="display:flex;align-items:center;justify-content:center">
+                <div style="background:rgba(239,68,68,.2);padding:30px;border-radius:12px;border:2px dashed var(--red);text-align:center">
+                    <p style="color:var(--red);font-size:14px;margin-bottom:8px">margin (espaço fora)</p>
+                    <div style="background:rgba(234,179,8,.2);padding:24px;border-radius:8px;border:2px solid var(--yellow)">
+                        <p style="color:var(--yellow);font-size:14px;margin-bottom:8px">border</p>
+                        <div style="background:rgba(59,130,246,.2);padding:20px;border-radius:6px">
+                            <p style="color:var(--accent);font-size:14px;margin-bottom:8px">padding (espaço dentro)</p>
+                            <div style="background:rgba(34,197,94,.2);padding:16px;border-radius:4px;text-align:center">
+                                <p style="color:var(--green);font-size:16px;font-weight:600">Conteúdo</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div>
+                <div class="card ca" style="margin-bottom:10px">
+                    <h3>margin</h3>
+                    <p>Espaço FORA da caixa. Empurra outras caixas pra longe.</p>
+                </div>
+                <div class="card co" style="margin-bottom:10px">
+                    <h3>border</h3>
+                    <p>A borda da caixa. Pode ter cor, espessura e estilo.</p>
+                </div>
+                <div class="card ca" style="margin-bottom:10px">
+                    <h3>padding</h3>
+                    <p>Espaço DENTRO da caixa. Distância entre a borda e o conteúdo.</p>
+                </div>
+                <div class="card" style="border-left:4px solid var(--green)">
+                    <h3>content</h3>
+                    <p>O conteúdo em si (texto, imagem).</p>
+                </div>
+            </div>
+        </div>
+        <div class="sn">07</div>
+        <div class="lf">IbTech — Ibmec BH</div>
+    </div>
+
+    <!-- S8: FLEXBOX -->
+    <div class="slide" id="s8">
+        <div class="tag">Bloco 1 — CSS</div>
+        <h2><span>Flexbox</span>: organizando caixas</h2>
+        <div class="g2">
+            <div>
+                <div class="cb" style="font-size:14px">
+                    <span class="sel">.container</span> {<br>
+                    &nbsp;&nbsp;<span class="prop">display</span>: <span class="val">flex</span>;<br>
+                    &nbsp;&nbsp;<span class="prop">gap</span>: <span class="num">16px</span>;<br>
+                    &nbsp;&nbsp;<span class="prop">justify-content</span>: <span class="val">center</span>;<br>
+                    &nbsp;&nbsp;<span class="prop">align-items</span>: <span class="val">center</span>;<br>
+                    }
+                </div>
+                <div class="box-demo" style="margin-top:20px;justify-content:center">
+                    <div class="box-item">Card 1</div>
+                    <div class="box-item">Card 2</div>
+                    <div class="box-item">Card 3</div>
+                </div>
+                <p style="text-align:center;color:var(--muted);font-size:14px;margin-top:8px">3 caixas lado a lado com gap entre elas</p>
+            </div>
+            <div>
+                <div class="card ca" style="margin-bottom:10px">
+                    <h3>display: flex</h3>
+                    <p>Ativa o Flexbox no container. Filhos ficam lado a lado.</p>
+                </div>
+                <div class="card ca" style="margin-bottom:10px">
+                    <h3>gap</h3>
+                    <p>Espaçamento entre os filhos.</p>
+                </div>
+                <div class="card ca" style="margin-bottom:10px">
+                    <h3>justify-content</h3>
+                    <p>Alinha no eixo horizontal (center, space-between, flex-start).</p>
+                </div>
+                <div class="card ca">
+                    <h3>align-items</h3>
+                    <p>Alinha no eixo vertical (center, flex-start, flex-end).</p>
+                </div>
+            </div>
+        </div>
+        <div class="sn">08</div>
+        <div class="lf">IbTech — Ibmec BH</div>
+    </div>
+
+    <!-- S9: TRANSIÇÃO JS -->
+    <div class="slide cs" id="s9">
+        <div class="tag">Bloco 2</div>
+        <h1><span>JavaScript</span></h1>
+        <p class="sub">Conectando lógica com a interface</p>
+        <div class="hb" style="max-width:600px">
+            <p>Vocês já sabem if, for, variáveis e tipos. Em JS, a sintaxe é quase igual ao C. A diferença é que aqui vocês controlam a tela.</p>
+        </div>
+        <div class="sn">09</div>
+        <div class="lf">IbTech — Ibmec BH</div>
+    </div>
+
+    <!-- S10: JS BÁSICO -->
+    <div class="slide" id="s10">
+        <div class="tag">Bloco 2 — JavaScript</div>
+        <h2>Variáveis e <span>sintaxe</span></h2>
+        <div class="g2">
+            <div>
+                <h3>C (o que vocês já sabem)</h3>
+                <div class="cb" style="font-size:14px">
+                    <span class="type">int</span> idade = <span class="num">21</span>;<br>
+                    <span class="type">float</span> nota = <span class="num">8.5</span>;<br>
+                    <span class="type">char</span> nome[] = <span class="str">"Igor"</span>;<br><br>
+                    <span class="kw">if</span> (idade >= <span class="num">18</span>) {<br>
+                    &nbsp;&nbsp;<span class="fn">printf</span>(<span class="str">"Maior\n"</span>);<br>
+                    }<br><br>
+                    <span class="kw">for</span> (<span class="type">int</span> i = <span class="num">0</span>; i < <span class="num">5</span>; i++) {<br>
+                    &nbsp;&nbsp;<span class="fn">printf</span>(<span class="str">"%d\n"</span>, i);<br>
+                    }
+                </div>
+            </div>
+            <div>
+                <h3>JavaScript (quase igual)</h3>
+                <div class="cb" style="font-size:14px">
+                    <span class="kw">let</span> idade = <span class="num">21</span>;<br>
+                    <span class="kw">let</span> nota = <span class="num">8.5</span>;<br>
+                    <span class="kw">let</span> nome = <span class="str">"Igor"</span>;<br><br>
+                    <span class="kw">if</span> (idade >= <span class="num">18</span>) {<br>
+                    &nbsp;&nbsp;<span class="fn">console.log</span>(<span class="str">"Maior"</span>);<br>
+                    }<br><br>
+                    <span class="kw">for</span> (<span class="kw">let</span> i = <span class="num">0</span>; i < <span class="num">5</span>; i++) {<br>
+                    &nbsp;&nbsp;<span class="fn">console.log</span>(i);<br>
+                    }
+                </div>
+            </div>
+        </div>
+        <div class="hb">
+            <p><strong>let</strong> no lugar do tipo. <strong>console.log</strong> no lugar do printf. O resto é igual.</p>
+        </div>
+        <div class="sn">10</div>
+        <div class="lf">IbTech — Ibmec BH</div>
+    </div>
+
+    <!-- S11: DOM -->
+    <div class="slide" id="s11">
+        <div class="tag">Bloco 2 — JavaScript</div>
+        <h2>Pegando elementos: <span>querySelector</span></h2>
+        <div class="g2">
+            <div>
+                <h3>HTML</h3>
+                <div class="cb" style="font-size:14px">
+                    <span class="tag-name">&lt;h1</span> <span class="attr">id</span>=<span class="val">"titulo"</span><span class="tag-name">&gt;</span>Olá<span class="tag-name">&lt;/h1&gt;</span><br>
+                    <span class="tag-name">&lt;button</span> <span class="attr">id</span>=<span class="val">"btn"</span><span class="tag-name">&gt;</span>Clique<span class="tag-name">&lt;/button&gt;</span>
+                </div>
+                <h3 style="margin-top:20px">JavaScript</h3>
+                <div class="cb" style="font-size:14px">
+                    <span class="cm">// Pegar elemento pelo id</span><br>
+                    <span class="kw">let</span> titulo = document.<span class="fn">querySelector</span>(<span class="str">"#titulo"</span>);<br>
+                    <span class="kw">let</span> btn = document.<span class="fn">querySelector</span>(<span class="str">"#btn"</span>);<br><br>
+                    <span class="cm">// Mudar o texto</span><br>
+                    titulo.<span class="prop">textContent</span> = <span class="str">"Novo título!"</span>;<br><br>
+                    <span class="cm">// Mudar o estilo</span><br>
+                    titulo.style.<span class="prop">color</span> = <span class="str">"blue"</span>;
+                </div>
+            </div>
+            <div>
+                <h3>Como funciona</h3>
+                <div class="card ca" style="margin-bottom:10px">
+                    <h3>querySelector("#id")</h3>
+                    <p>Pega pelo id (usa #)</p>
+                </div>
+                <div class="card ca" style="margin-bottom:10px">
+                    <h3>querySelector(".classe")</h3>
+                    <p>Pega pela classe (usa .)</p>
+                </div>
+                <div class="card ca" style="margin-bottom:10px">
+                    <h3>.textContent</h3>
+                    <p>Muda o texto do elemento</p>
+                </div>
+                <div class="card ca">
+                    <h3>.style.propriedade</h3>
+                    <p>Muda o CSS pelo JS</p>
+                </div>
+            </div>
+        </div>
+        <div class="sn">11</div>
+        <div class="lf">IbTech — Ibmec BH</div>
+    </div>
+
+    <!-- S12: EVENTOS -->
+    <div class="slide" id="s12">
+        <div class="tag">Bloco 2 — JavaScript</div>
+        <h2>Eventos: <span>quando o usuário interage</span></h2>
+        <div class="g2">
+            <div>
+                <div class="cb" style="font-size:14px">
+                    <span class="cm">// Quando clicar no botão...</span><br>
+                    btn.<span class="fn">addEventListener</span>(<span class="str">"click"</span>, <span class="kw">function</span>() {<br>
+                    &nbsp;&nbsp;titulo.<span class="prop">textContent</span> = <span class="str">"Clicou!"</span>;<br>
+                    &nbsp;&nbsp;titulo.style.<span class="prop">color</span> = <span class="str">"red"</span>;<br>
+                    });<br><br>
+                    <span class="cm">// Versão com arrow function (atalho)</span><br>
+                    btn.<span class="fn">addEventListener</span>(<span class="str">"click"</span>, () => {<br>
+                    &nbsp;&nbsp;titulo.<span class="prop">textContent</span> = <span class="str">"Clicou!"</span>;<br>
+                    });
+                </div>
+            </div>
+            <div>
+                <h3>Eventos comuns</h3>
+                <div class="card ca" style="margin-bottom:10px">
+                    <h3>"click"</h3>
+                    <p>Quando clica no elemento</p>
+                </div>
+                <div class="card ca" style="margin-bottom:10px">
+                    <h3>"mouseover"</h3>
+                    <p>Quando passa o mouse por cima</p>
+                </div>
+                <div class="card ca" style="margin-bottom:10px">
+                    <h3>"input"</h3>
+                    <p>Quando digita num campo de texto</p>
+                </div>
+                <div class="card ca">
+                    <h3>"keydown"</h3>
+                    <p>Quando pressiona uma tecla</p>
+                </div>
+            </div>
+        </div>
+        <div class="hb">
+            <p>addEventListener = "quando acontecer ISSO, faça AQUILO". É o if do mundo visual.</p>
+        </div>
+        <div class="sn">12</div>
+        <div class="lf">IbTech — Ibmec BH</div>
+    </div>
+
+    <!-- S13: classList -->
+    <div class="slide" id="s13">
+        <div class="tag">Bloco 2 — JavaScript</div>
+        <h2>Trocando estilos com <span>classList</span></h2>
+        <div class="g2">
+            <div>
+                <h3>CSS</h3>
+                <div class="cb" style="font-size:14px">
+                    <span class="sel">.dark</span> {<br>
+                    &nbsp;&nbsp;<span class="prop">background-color</span>: <span class="val">#0a0a0f</span>;<br>
+                    &nbsp;&nbsp;<span class="prop">color</span>: <span class="val">white</span>;<br>
+                    }<br><br>
+                    <span class="sel">.light</span> {<br>
+                    &nbsp;&nbsp;<span class="prop">background-color</span>: <span class="val">#ffffff</span>;<br>
+                    &nbsp;&nbsp;<span class="prop">color</span>: <span class="val">black</span>;<br>
+                    }
+                </div>
+                <h3 style="margin-top:16px">JavaScript</h3>
+                <div class="cb" style="font-size:14px">
+                    btn.<span class="fn">addEventListener</span>(<span class="str">"click"</span>, () => {<br>
+                    &nbsp;&nbsp;document.body.classList.<span class="fn">toggle</span>(<span class="str">"light"</span>);<br>
+                    });
+                </div>
+            </div>
+            <div>
+                <div class="card ca" style="margin-bottom:10px">
+                    <h3>.classList.add("classe")</h3>
+                    <p>Adiciona uma classe ao elemento</p>
+                </div>
+                <div class="card ca" style="margin-bottom:10px">
+                    <h3>.classList.remove("classe")</h3>
+                    <p>Remove uma classe</p>
+                </div>
+                <div class="card ca">
+                    <h3>.classList.toggle("classe")</h3>
+                    <p>Adiciona se não tem, remove se tem. Perfeito pra botões liga/desliga.</p>
+                </div>
+                <div class="hb" style="margin-top:16px">
+                    <p>Em vez de mudar style.color direto no JS, mude a classe. O CSS faz o resto. Mais limpo e organizado.</p>
+                </div>
+            </div>
+        </div>
+        <div class="sn">13</div>
+        <div class="lf">IbTech — Ibmec BH</div>
+    </div>
+
+    <!-- S14: TRANSIÇÃO EXERCÍCIO -->
+    <div class="slide cs" id="s14">
+        <div class="tag">Bloco 3</div>
+        <h1>Exercício <span>prático</span></h1>
+        <p class="sub">Vocês vão receber um código base e transformar ele</p>
+        <div class="sn">14</div>
+        <div class="lf">IbTech — Ibmec BH</div>
+    </div>
+
+    <!-- S15: EXERCÍCIO DETALHES -->
+    <div class="slide" id="s15">
+        <div class="tag">Bloco 3 — Exercício</div>
+        <h2>Card de membro da <span>IbTech</span></h2>
+        <div class="g2">
+            <div>
+                <h3>O que vocês recebem</h3>
+                <ul>
+                    <li>HTML com a estrutura pronta (divs, textos, botão)</li>
+                    <li>CSS mínimo: funcional mas feio (sem cores, sem Flexbox, tudo empilhado)</li>
+                    <li>JS com função vazia</li>
+                </ul>
+                <h3 style="margin-top:20px">O que vocês fazem</h3>
+                <ul>
+                    <li><strong style="color:var(--accent)">Nível 1:</strong> Estilizar com CSS (cores, fontes, bordas, espaçamento)</li>
+                    <li><strong style="color:var(--orange)">Nível 2:</strong> Organizar layout com Flexbox (cards lado a lado)</li>
+                    <li><strong style="color:var(--purple)">Nível 3:</strong> JS: botão que troca tema (claro/escuro)</li>
+                    <li><strong style="color:var(--green)">Desafio:</strong> Criar mais cards dinamicamente com JS</li>
+                </ul>
+            </div>
+            <div class="card" style="border:2px solid var(--accent)">
+                <h3>Regras</h3>
+                <p style="margin-bottom:12px">Abram o arquivo base no VS Code.</p>
+                <p style="margin-bottom:12px">Usem a extensão Live Server pra ver mudanças em tempo real.</p>
+                <p style="margin-bottom:12px">Cada nível depende do anterior.</p>
+                <p>Vocês têm ~50 minutos. Avancem o máximo que conseguirem.</p>
+            </div>
+        </div>
+        <div class="sn">15</div>
+        <div class="lf">IbTech — Ibmec BH</div>
+    </div>
+
+    <!-- S16: ENCERRAMENTO -->
+    <div class="slide cs" id="s16">
+        <div class="tag">Encerramento</div>
+        <h1>Recapitulando</h1>
+        <div class="g3" style="margin-top:30px;max-width:900px">
+            <div class="card ca">
+                <h3>HTML</h3>
+                <p>Estrutura. Tags. Tudo é caixa. class e id.</p>
+            </div>
+            <div class="card co">
+                <h3>CSS</h3>
+                <p>Estilo. Box model. Flexbox. Seletores.</p>
+            </div>
+            <div class="card cp">
+                <h3>JavaScript</h3>
+                <p>querySelector. addEventListener. classList. Interatividade.</p>
+            </div>
+        </div>
+        <div class="card" style="margin-top:30px;max-width:600px">
+            <h3>Tarefa pra casa</h3>
+            <p>Terminar os níveis do exercício. Quem chegou no desafio, tenta personalizar ao máximo. Trazer dúvidas pro próximo encontro.</p>
+        </div>
+        <div class="sn">16</div>
+        <div class="lf">IbTech — Liga de Tecnologia | Ibmec BH</div>
+    </div>
+
+    <div class="nh">← → ou clique pra navegar</div>
+    <script src="aula02_frontend_ibtech.js"></script>
+</body>
+</html>

@@ -1,0 +1,106 @@
+/* ============================================
+   EXERCÍCIO - IbTech Encontro 02
+
+   NÍVEL 1: Estilize os cards
+   - Mude as cores (background, color)
+   - Adicione padding, margin, border-radius
+   - Mude as fontes (font-family, font-size)
+   - Adicione bordas (border)
+
+   NÍVEL 2: Organize o layout
+   - Use display: flex no .container pra colocar os cards lado a lado
+   - Use gap pra espaçar
+   - Use justify-content e align-items pra alinhar
+   - Centralize tudo na tela
+
+   NÍVEL 3: Faça o botão de tema funcionar (vá pro JavaScript)
+
+   DESAFIO: Crie mais cards usando JavaScript (vá pro JavaScript)
+   ============================================ */
+
+body {
+    /* NÍVEL 1: mude as cores aqui */
+    background-color: white;
+    color: black;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+.header {
+    /* NÍVEL 1: estilize o header */
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.header h1 {
+    /* NÍVEL 1: mude tamanho, cor, etc */
+}
+
+.container {
+    /* NÍVEL 2: ative o flexbox aqui
+       display: flex;
+       gap: ??px;
+       justify-content: ??;
+       align-items: ??;
+       flex-wrap: wrap;
+    */
+}
+
+.card {
+    /* NÍVEL 1: estilize os cards
+       background-color: ??;
+       padding: ??px;
+       border-radius: ??px;
+       border: ??;
+       width: ??px;
+    */
+    margin-bottom: 10px;
+}
+
+.card img {
+    /* NÍVEL 1: estilize a imagem
+       width: ??px;
+       height: ??px;
+       border-radius: 50%;    (faz ficar redonda)
+       object-fit: cover;
+    */
+}
+
+.card h2 {
+    /* NÍVEL 1: estilize o nome */
+}
+
+.card .cargo {
+    /* NÍVEL 1: estilize o cargo (cor diferente, tamanho menor) */
+}
+
+.card .bio {
+    /* NÍVEL 1: estilize a bio */
+}
+
+.btn-tema {
+    /* NÍVEL 1: estilize o botão
+       padding: ??px ??px;
+       border: none;
+       border-radius: ??px;
+       cursor: pointer;
+       font-size: ??px;
+    */
+}
+
+/* NÍVEL 3: crie a classe .dark aqui
+.dark {
+    background-color: #0a0a0f;
+    color: #e2e8f0;
+}
+
+.dark .card {
+    background-color: #12121a;
+}
+
+.dark .btn-tema {
+    background-color: #e2e8f0;
+    color: #0a0a0f;
+}
+*/
